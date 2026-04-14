@@ -1,0 +1,5 @@
+/home/ubuntu/Desktop/chat-application/build/CMakeFiles/chat_app.dir
+/home/ubuntu/Desktop/chat-application/build/CMakeFiles/edit_cache.dir
+/home/ubuntu/Desktop/chat-application/build/CMakeFiles/rebuild_cache.dir
+/home/ubuntu/Desktop/chat-application/build/CMakeFiles/chat_app_autogen_timestamp_deps.dir
+/home/ubuntu/Desktop/chat-application/build/CMakeFiles/chat_app_autogen.dir
